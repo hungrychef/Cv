@@ -10,20 +10,39 @@
   /* THEME: 60/30/10 (19 Nov 2026). 60% midnight black background, 30% white for text, headline and numbers,
      10% lime only on the buttons (with black text). Every colour on the page comes from this block. */
   :root{
+    color-scheme:light;
+    --bg:#f5f8ff; --bg-rgb:245,248,255; --bg2:#eaf1fe; --panel:#ffffff;
+    --ink:#00246b; --ink-rgb:0,36,107; --muted:#46557a;
+    --stroke:rgba(0,36,107,.12);
+    --a1:#00246b; --a2:#00246b; --a3:#9fb6e6; --hot:#2b5ce6;
+    --accent:#2b5ce6; --accent-rgb:43,92,230; --on-accent:#ffffff;   /* royal blue, buttons only */
+    --on-grad:#ffffff;                                               /* text on the navy badges and icons */
+    --glow-rgb:202,220,252; --glow1:.55; --glow2:.45;                /* light-blue background tint */
+    --sand:#cadcfc; --blob-opacity:.35;
+    --grad:linear-gradient(120deg,#00246b,#00246b);
+    --shadow:0 18px 50px rgba(0,36,107,.10);
+    --maxw:1080px;
+  }
+  /* Light theme: "dark and light blue" (Webflow's pairing for trust and clarity), 60/30/10.
+     60% near-white #f5f8ff, 30% navy #00246b (text, headings, badges), 10% royal blue #2b5ce6 (buttons).
+     Contrast (WCAG): navy on background 13.5:1, muted text 6.9:1, white on buttons 5.6:1. */
+  /* PREVIOUS THEME (black, white and lime). To switch back, replace the :root block above with this one.
+  :root{
     color-scheme:dark;
     --bg:#0b0b0c; --bg-rgb:11,11,12; --bg2:#111113; --panel:#161618;
     --ink:#ffffff; --ink-rgb:255,255,255; --muted:#a1a1aa;
     --stroke:rgba(255,255,255,.10);
     --a1:#ffffff; --a2:#ffffff; --a3:#71717a; --hot:#c6f432;
-    --accent:#c6f432; --accent-rgb:198,244,50; --on-accent:#0b0b0c;  /* lime, buttons only */
-    --on-grad:#0b0b0c;                                               /* text on the white badges and icons */
-    --glow-rgb:255,255,255; --glow1:.07; --glow2:.04;                /* background tint */
+    --accent:#c6f432; --accent-rgb:198,244,50; --on-accent:#0b0b0c;
+    --on-grad:#0b0b0c;
+    --glow-rgb:255,255,255; --glow1:.07; --glow2:.04;
     --sand:#d6c4a4; --blob-opacity:0;
     --grad:linear-gradient(120deg,#ffffff,#ffffff);
     --shadow:0 18px 50px rgba(0,0,0,.45);
     --maxw:1080px;
   }
-  /* PREVIOUS THEME (navy, cream and coral). To switch back, replace the :root block above with this one.
+  */
+  /* OLDER THEME (navy, cream and coral).
   :root{
     color-scheme:light;
     --bg:#f4ede0; --bg-rgb:244,237,224; --bg2:#ece2d0; --panel:#fbf8f2;
@@ -552,5 +571,6 @@
   }, {threshold:.5});
   document.querySelectorAll('.stat .num').forEach(el=>statIO.observe(el));
 </script>
+<script src="assistant.js" data-profile="sales" defer></script>
 </body>
 </html>
